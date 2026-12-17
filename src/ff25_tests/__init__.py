@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from ff25-tests!")
+"""Fama-MacBeth and GRS tests on the Fama-French 25 size/BM portfolios."""
