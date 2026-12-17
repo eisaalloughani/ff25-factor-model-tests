@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [project.scripts]
-ff25-tests = "ff25_tests:main"
+ff25-tests = "ff25_tests.pipeline:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
